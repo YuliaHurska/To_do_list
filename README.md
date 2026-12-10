@@ -73,25 +73,25 @@ The following screenshots demonstrate the application running in the terminal.
 
 Adding tasks, changing their statuses, and removing a task.
 
-![Adding and managing tasks](screenshots/add-and-manage-tasks.png)
+![Adding and managing tasks](Screenshots/add-and-manage-tasks.png)
 
 ### 2. Searching and counting tasks
 
 Search results, the task list, and task counts.
 
-![Searching and counting tasks](screenshots/search-and-count-tasks.png)
+![Searching and counting tasks](Screenshots/search-and-count-tasks.png)
 
 ### 3. JSON import and export
 
 Importing tasks and exporting the task list as JSON.
 
-![JSON import and export](screenshots/json-import-export.png)
+![JSON import and export](Screenshots/json-import-export.png)
 
 ### 4. Error handling
 
 Validation errors, invalid IDs, missing tasks, and invalid JSON.
 
-![Error handling](screenshots/error-handling.png)
+![Error handling](Screenshots/error-handling.png)
 
 ## Challenges encountered
 

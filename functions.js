@@ -18,6 +18,7 @@ function addTask(title, completed = false) {
 }
 
 // Display All Tasks
+
 function showTasks() {
   let result = "";
 
@@ -51,6 +52,7 @@ function markCompleted(id) {
 }
 
 //Change Completed status(toggle)
+
 function changeCompletedStatus(id) {
   if (!Number.isInteger(id) || id <= 0) {
     throw new TypeError("ID must be a positive integer");
@@ -71,6 +73,7 @@ function changeCompletedStatus(id) {
 }
 
 // Remove Task
+
 function removeTask(id) {
   if (!Number.isInteger(id) || id <= 0) {
     throw new TypeError("ID must be a positive integer");
@@ -99,6 +102,7 @@ function countTasks() {
 }
 
 // Count Completed Tasks
+
 function countCompletedTasks() {
   let taskCopleted = 0;
   for (let i = 0; i < tasks.length; i++) {
@@ -141,7 +145,7 @@ function exportTasks() {
   return JSON.stringify(tasks, null, 2);
 }
 
-// // Import
+//Import
 
 function importTasks(jsonString) {
   let jsonParsed = JSON.parse(jsonString);
